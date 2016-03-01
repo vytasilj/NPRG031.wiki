@@ -1,0 +1,3 @@
+- breakpoint, debugování ve Visual Studiu,
+- kolekce,
+- DFS, BFS,
