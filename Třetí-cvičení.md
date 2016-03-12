@@ -14,7 +14,8 @@ Ukazovali jsme si:
 V Lesson03HomeExercise naimplementovat metody Find, Contains, Remove v třídě TreeNode.
 TreeNode reprezentuje strom hodnot, je převzatý z třídy Node, kterou jsme si již ukazovali. Oproti Node TreeNde neobsahuje generiku. <br/>
 Výslednou třídu TreeNode mi posílejte na mail: jiri.vytasil@gmail.com s předmětem zprávy "NPRG031 TreeNode". <br/>
-V případě nějakých nejasností mě neváhejte kontaktovat.
+V případě nějakých nejasností mě neváhejte kontaktovat. <br/>
+_Deadline: 28.3.2016 0:00_
 
 **Články, které doporučuji přečíst:** <br/>
 Polymorfismus <br/>
