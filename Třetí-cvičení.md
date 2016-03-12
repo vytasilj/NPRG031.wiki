@@ -10,6 +10,12 @@ Ukazovali jsme si:
  - nelze dědit od více tříd,
  - třída může mít jen jednu třídu jako předka + libovolné množství interfaců
 
+**Domácí cvičení:** <br/>
+V Lesson03HomeExercise naimplementovat metody Find, Contains, Remove v třídě TreeNode.
+TreeNode reprezentuje strom hodnot, je převzatý z třídy Node, kterou jsme si již ukazovali. Oproti Node TreeNde neobsahuje generiku. <br/>
+Výslednou třídu TreeNode mi posílejte na mail: jiri.vytasil@gmail.com s předmětem zprávy "NPRG031 TreeNode". <br/>
+V případě nějakých nejasností mě neváhejte kontaktovat.
+
 **Články, které doporučuji přečíst:** <br/>
 Polymorfismus <br/>
 http://www.codeproject.com/Articles/602141/Polymorphism-in-NET <br/>
