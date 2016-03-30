@@ -17,3 +17,7 @@ Pro použití NUnit testů se lze podívat do [dokumentace k 2.6.4](http://www.n
 Testy používají atributy. Více o atributech na:<br/>
 [https://msdn.microsoft.com/en-us/library/aa288454(v=vs.71).aspx](https://msdn.microsoft.com/en-us/library/aa288454(v=vs.71).aspx)<br/>
 [http://www.codeproject.com/Articles/827091/Csharp-Attributes-in-minutes](http://www.codeproject.com/Articles/827091/Csharp-Attributes-in-minutes) (toto je hezčí clánek)
+
+Dále jsme se jen podívali na struktury (struct):<br/>
+[http://stackoverflow.com/questions/13049/whats-the-difference-between-struct-and-class-in-net](http://stackoverflow.com/questions/13049/whats-the-difference-between-struct-and-class-in-net)<br/>
+[https://msdn.microsoft.com/en-us/library/ms229017(v=vs.110).aspx](https://msdn.microsoft.com/en-us/library/ms229017(v=vs.110).aspx)
