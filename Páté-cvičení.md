@@ -1,6 +1,6 @@
 Během tohoto cvičení jsme si ukazovali testy.
 
-Doporučuji knihovnu [NUnit](http://www.nunit.org/).
+Doporučuji knihovnu [NUnit](http://www.nunit.org/), ale je možné použít i jiné knihovny pro testování.
 Pro spuštění testů ve Visual studiu je potřeba doinstalovat extension [NUnit Test Adapter](https://visualstudiogallery.msdn.microsoft.com/6ab922d0-21c0-4f06-ab5f-4ecd1fe7175d).
 Pro toto rozšíření je nutné používat NUnit ve verzi <= 2.6.4.
 Pro použití vyšší verze je potřeba novější [NUnit3 Test Adapter](https://visualstudiogallery.msdn.microsoft.com/0da0f6bd-9bb6-4ae3-87a8-537788622f2d).
