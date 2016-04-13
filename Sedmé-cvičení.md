@@ -5,5 +5,5 @@ Jedna obsahuje konzolovou aplikaci, která provádí jednoduché operace dle př
 Druhá aplikace obsahuje kalkulačku napsanou ve WinForms.
 
 ### Úkol:
-**Deadline: 20. 4. 2016 15:30** <br/>
+**Deadline: 25. 4. 2016 00:00** <br/>
 Úkolem je přidat do kalkulačky další tři funkce dle vlastního výběru (včetně tlačítek).
